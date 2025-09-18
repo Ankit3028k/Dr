@@ -182,7 +182,7 @@ body {
     }
     .mobile-view {
         display: flex;
-        background-image: url("bg-mobile.jpg");
+        background-image: url("bg.jpg");
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
@@ -190,6 +190,6 @@ body {
         width: 100%;
     }
     .right {
-        margin-top: 65% !important;
+        margin-top: 40% !important;
     }
 }
