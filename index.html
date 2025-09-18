@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr. Sabina Vij & Dr. Amit Vij - Medical Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans">
+    <div class="animated-bg">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="web-view">
+        <!-- <h1 class="web-title">Our Doctors</h1> -->
+        <div class="doctor-cards-container">
+            <div class="doctor-card">
+                <img src="sabina.jpg" alt="Dr. Sabina">
+                <h3>Dr. Sabina Vij</h3>
+                <p class="specialty">Pediatric Specialist</p>
+                <p class="text-gray-700 p-5 mb-4">
+                    Dr. Sabina Vij has gained vast experience working in esteemed government hospitals, including Pt. Madan
+                    <span class="more-text" id="more1">
+                        Mohan Malaviya Hospital, Malviya Nagar, New Delhi, where she worked as a pediatric specialist for 3
+                        years, and ESI Hospital, Okhla, for over 5 years.
+                    </span>
+                    <a class="readmore" href="javascript:void(0);" onclick="readMore('more1', 'read-more1')" id="read-more1">Read More</a>
+                </p>
+                <a href="https://pedsvij.com"><button class="bg-pink-500 hover:bg-pink-700 text-white font-bold py-2 px-4 rounded">
+                        View Website <i class="fas fa-arrow-right"></i>
+                    </button></a>
+            </div>
+            <div class="center-logo">
+                <img src="center.png" alt="center">
+            </div>
+            <div class="doctor-card">
+                <img src="amit.jpg" alt="Dr. Amit">
+                <h3>Dr. Amit Vij</h3>
+                <p class="specialty">Dermatology, Venereology & Leprology</p>
+                <p class="text-gray-700 p-5 mb-4">
+                    Dr. Amit Vij has done his M.D. in Dermatology, Venereology & Leprology. He worked
+                    <span class="more-text" id="more2">
+                        as a Senior Resident at the Department of Dermatology & STD at University College of Medical
+                        Sciences (UCMS) Medical College and Guru Teg Bahadur (GTB) Hospital, Delhi for a period of 3 years.
+                    </span>
+                    <a class="readmore" href="javascript:void(0);" onclick="readMore('more2', 'read-more2')" id="read-more2">Read More</a>
+                </p>
+                <a href="https://www.dramitvij.com/"> <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
+                        View Website <i class="fas fa-arrow-right"></i>
+                    </button></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-view justify-center items-center  space-y-8 p-4">
+        <div class="w-full font-[500]  mt-[65%] max-w-sm    text-center">
+            <img class="w-24 h-24 rounded-full mx-auto mb-4" src="sabina.jpg" alt="Dr. Sabina">
+            <p class="text-gray-700 p-5 mb-4">
+                Dr. Sabina Vij has gained vast experience working in esteemed government hospitals, including Pt. Madan
+                <span class="more-text" id="more1-mobile">
+                    Mohan Malaviya Hospital, Malviya Nagar, New Delhi, where she worked as a pediatric specialist for 3
+                    years, and ESI Hospital, Okhla, for over 5 years.
+                </span>
+                <a class="readmore" href="javascript:void(0);" onclick="readMore('more1-mobile', 'read-more1-mobile')" id="read-more1-mobile">Read More</a>
+            </p>
+            <a href="https://pedsvij.com"><button class="bg-pink-500 hover:bg-pink-700 text-white font-bold py-2 px-4 rounded">
+                    View Website
+                </button></a>
+        </div>
+        <div class="w-full font-[500]  right mt-[65%] max-w-sm te   text-center">
+            <img class="w-24 h-24 rounded-full mx-auto mb-4" src="amit.jpg" alt="Dr. Amit">
+            <p class="text-gray-700 p-5 mb-4">
+                Dr. Amit Vij has done his M.D. in Dermatology, Venereology & Leprology. He worked
+                <span class="more-text" id="more2-mobile">
+                    as a Senior Resident at the Department of Dermatology & STD at University College of Medical
+                    Sciences (UCMS) Medical College and Guru Teg Bahadur (GTB) Hospital, Delhi for a period of 3 years.
+                </span>
+                <a class="readmore" href="javascript:void(0);" onclick="readMore('more2-mobile', 'read-more2-mobile')" id="read-more2-mobile">Read More</a>
+            </p>
+            <a href="https://www.dramitvij.com/"> <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
+                    View Website
+                </button></a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
